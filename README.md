@@ -1,3 +1,5 @@
+# Netflix Content Exploratory Data Analysis
+
 ### Project Overview:
 - *This project performs a deep-dive Exploratory Data Analysis (EDA) on the Netflix dataset to uncover content trends, geographic production hubs, and audience demographics. By analyzing over 8,800 rows, we identify how Netflix has scaled its library and shifted its strategy toward international markets and mature audiences.*
 
